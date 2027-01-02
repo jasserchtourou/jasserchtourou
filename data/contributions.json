@@ -1,9 +1,9 @@
 {
  "username": "jasserchtourou",
- "generated": "2027-01-01",
- "total": 307,
- "active_days": 110,
- "current_streak": 17,
+ "generated": "2027-01-02",
+ "total": 308,
+ "active_days": 111,
+ "current_streak": 18,
  "longest_streak": 61,
  "best_day": {
   "date": "2026-11-11",
@@ -23,7 +23,7 @@
   "2026-10": 50,
   "2026-11": 102,
   "2026-12": 56,
-  "2027-01": 0
+  "2027-01": 1
  },
  "days": [
   {
@@ -1873,6 +1873,11 @@
   },
   {
    "date": "2027-01-01",
+   "level": 1,
+   "count": 1
+  },
+  {
+   "date": "2027-01-02",
    "level": 0,
    "count": 0
   }
